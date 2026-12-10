@@ -15,13 +15,13 @@ En codirection avec [Jean-François Lapierre](https://www.lapierrelab.com)
 
 Quel est l'impact des feux de forêt sur le cycle du carbone aquatique? Dans ma thèse, j'utilise une combinaison d'approches pour répondre à cette vaste question à différentes échelles spatiales et temporelles.
 
-Mon site d'étude au sein du laboratoire se trouve au nord du Saguenay. J'y effectue des suivi du niveau d'eau le long de deux gradients hydrologiques, du ruisseau d'amont au lac d'amont, jusqu'aux lacs qui confluent en aval, dans des bassins versants touchés ou non par des feux de forêt. Dans les bassins brûlés, je suis aussi les concentrations de gaz dissous (CO₂, CH₄ et O₂) et j'applique des traceurs isotopiques du carbone et de l'eau le long de ces deux transects.
+Mon site d'étude au sein du laboratoire se trouve au nord du Saguenay. J'y effectue un suivi du niveau d'eau le long de deux gradients hydrologiques, du ruisseau d'amont au lac d'amont, jusqu'aux lacs qui confluent en aval, dans des bassins versants touchés ou non par des feux de forêt. Dans les bassins brûlés, je suis aussi les concentrations de gaz dissous (CO₂, CH₄ et O₂) et j'applique des traceurs isotopiques du carbone et de l'eau le long de ces deux transects.
 
 \[Pour en savoir plus → <a href="https://github.com/USERNAME" aria-label="GitHub"><i class="bi bi-github"></i></a> <a href="https://www.researchgate.net/profile/Mathilde-Belair" aria-label="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a> \]
 :::
 
 ::: g-col-4
-![](/images/members/Mathilde.png){fig-align="right" width="200"}
+![](/images/members/Mathilde.png){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -33,11 +33,11 @@ Comment les émissions de CO₂ et de CH₄ des ruisseaux de tête réagissent-e
 
 Mes sites d'étude sont répartis le long d'un gradient climatique et comprennent trois bassins versants forestiers d'amont instrumentés au Québec. Je combine plusieurs capteurs pour suivre en continu les concentrations de gaz dissous, l'expansion et la contraction du réseau hydrographique, ainsi que la dynamique des échanges gazeux issue de la turbulence de l'écoulement.
 
-\[Pour en savoir plus → <a href="https://github.com/USERNAME" aria-label="GitHub"><i class="bi bi-github"></i></a>
+\[Pour en savoir plus → <a href="https://github.com/USERNAME" aria-label="GitHub"><i class="bi bi-github"></i></a> \]
 :::
 
 ::: g-col-4
-![](/images/members/William.png){fig-align="right" width="200"}
+![](/images/members/WilliamTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 :::::::
 
@@ -57,7 +57,7 @@ Je suis responsable du [bassin versant d'amont de la SBL](https://www.google.ca/
 ::: g-col-4
 ### 
 
-![](/images/members/Leonie.png){fig-align="right" width="200"}
+![](/images/members/LeonieTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -75,7 +75,7 @@ J'ai produit le tutoriel « [Comment délimiter un bassin versant dans R](https:
 ::: g-col-4
 ### 
 
-![](/images/members/Joel.png){fig-align="right" width="200"}
+![](/images/members/JoelTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -91,7 +91,7 @@ Quelle est l'empreinte en gaz à effet de serre des fossés de drainage agricole
 ::: g-col-4
 ### 
 
-![](/images/members/Leon.png){fig-align="right" width="200"}
+![](/images/members/Leon.JPG){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -107,7 +107,7 @@ Nous étudions les populations de deux espèces rares de libellules, le *Phanogo
 ::: g-col-4
 ### 
 
-![](/images/members/Nina.png){fig-align="right" width="200"}
+![](/images/members/Nina.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 :::::::::::
 

@@ -14,7 +14,7 @@ description: "Chercheuse principale"
 
 ::::: grid
 ::: g-col-8
-Je suis biogéochimiste des bassins versants au Département de géographie de l'Université de Montréal. Mes recherches portent sur la façon dont le carbone et d'autres éléments sont transportés et transformés entre la terre et l'eau, d'un simple ruisseau jusqu'à l'échelle planétaire. Mon désir de faire de la recherche découlent d'une profonde curiosité envers le monde naturel et la manière dont il évoluera sous les pressions environnementales.
+Je suis biogéochimiste des bassins versants au Département de géographie de l'Université de Montréal. Mes recherches portent sur la façon dont le carbone et d'autres éléments sont transportés et transformés entre la terre et l'eau, d'un simple ruisseau jusqu'à l'échelle planétaire. Mon désir de faire de la recherche découle d'une profonde curiosité envers le monde naturel et la manière dont il évoluera sous les pressions environnementales.
 
 Mes recherches sont aussi influencées par un amour de longue date pour les arts visuels. Au fil de ma carrière universitaire, j'ai développé une expertise en visualisation de données et en programmation, que j'utilise autant pour analyser des données que pour communiquer la science. Pour moi, la science est une démarche fondamentalement créative, et chaque projet de recherche porte l'empreinte de la personne qui le mène. Comme directrice de recherche, j'adore voir ces trajectoires uniques se déployer et accompagner les personnes étudiantes tout au long du chemin.
 

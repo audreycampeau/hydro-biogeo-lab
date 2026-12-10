@@ -2,13 +2,19 @@
 title: "Ressources"
 listing:
   - id: tutorials
-    contents: ressources.yml # fichier source
+    contents: ressources.fr.yml # fichier source
     type: grid
     categories: true
     sort: "title"
     fields: [image, title, authors, description, categories]
   - id: dataviz
-    contents: dataviz.yml   # fichier source
+    contents: dataviz.fr.yml   # fichier source
+    type: grid
+    categories: true
+    sort: "date"
+    fields: [image, title, authors, description, categories]
+  - id: whiteboards
+    contents: whiteboards.fr.yml   # fichier source
     type: grid
     categories: true
     sort: "date"
@@ -23,4 +29,9 @@ listing:
 # Visualisation de données
 
 ::: {#dataviz}
+:::
+
+# Tableaux blancs
+
+::: {#whiteboards}
 :::

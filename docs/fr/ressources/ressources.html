@@ -109,6 +109,34 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-whiteboards .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-authors','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-image","listing-authors","listing-date","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-whiteboards'] = new List('listing-whiteboards', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
   </script><style>html{ scroll-behavior: smooth; }</style>
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script><script type="text/javascript">
 const typesetMath = (el) => {
@@ -186,7 +214,7 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../ressources/ressources.html" aria-current="page"> 
-<span class="menu-text">Ressources éducatives</span></a>
+<span class="menu-text">Ressources</span></a>
   </li>  
 </ul>
 </div> <!-- /navcollapse -->
@@ -202,19 +230,20 @@ window.Quarto = {
   <ul>
 <li><a href="#tutoriels" id="toc-tutoriels" class="nav-link active" data-scroll-target="#tutoriels">Tutoriels</a></li>
   <li><a href="#visualisation-de-donn%C3%A9es" id="toc-visualisation-de-données" class="nav-link" data-scroll-target="#visualisation-de-données">Visualisation de données</a></li>
+  <li><a href="#tableaux-blancs" id="toc-tableaux-blancs" class="nav-link" data-scroll-target="#tableaux-blancs">Tableaux blancs</a></li>
   </ul></nav><h5 class="quarto-listing-category-title">Catégories</h5>
 <div class="quarto-listing-category category-default">
-<div class="category" data-category="">Tous <span class="quarto-category-count">(3)</span>
+<div class="category" data-category="">Tous <span class="quarto-category-count">(4)</span>
 </div>
-<div class="category" data-category="RWR1Y2F0aW9u">Education <span class="quarto-category-count">(2)</span>
+<div class="category" data-category="JUMzJTg5ZHVjYXRpb24=">Éducation <span class="quarto-category-count">(3)</span>
 </div>
-<div class="category" data-category="R0lT">GIS <span class="quarto-category-count">(1)</span>
+<div class="category" data-category="SHlkcm9sb2dpZQ==">Hydrologie <span class="quarto-category-count">(1)</span>
 </div>
-<div class="category" data-category="SHlkcm9sb2d5">Hydrology <span class="quarto-category-count">(1)</span>
-</div>
-<div class="category" data-category="TGltbm9sb2d5">Limnology <span class="quarto-category-count">(2)</span>
+<div class="category" data-category="TGltbm9sb2dpZQ==">Limnologie <span class="quarto-category-count">(2)</span>
 </div>
 <div class="category" data-category="Ug==">R <span class="quarto-category-count">(3)</span>
+</div>
+<div class="category" data-category="U0lH">SIG <span class="quarto-category-count">(1)</span>
 </div>
 </div>
 </div>
@@ -237,26 +266,26 @@ window.Quarto = {
 </header><section id="tutoriels" class="level1"><h1>Tutoriels</h1>
 <div id="listing-tutorials" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UiUyQ0dJUyUyQ0h5ZHJvbG9neQ==">
+<div class="g-col-1" data-index="0" data-categories="UiUyQ1NJRyUyQ0h5ZHJvbG9naWU=">
 <a href="https://audreycampeau.github.io/tutoriel-delim-BV/" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="../images/tutorials/watershed_delin_preview.png" class="thumbnail-image card-img" style="height: 150px;"></p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title" data-anchor-id="tutoriels">
-Comment delimiter un bassin versant dans R?
+Comment délimiter un bassin versant dans R?
 </h5>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('R0lT'); return false;">GIS</div>
+<div class="listing-category" onclick="window.quartoListingCategory('U0lH'); return false;">SIG</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('SHlkcm9sb2d5'); return false;">Hydrology</div>
+<div class="listing-category" onclick="window.quartoListingCategory('SHlkcm9sb2dpZQ=='); return false;">Hydrologie</div>
 
 </div>
 <div class="card-text listing-description delink">
-<p>Ce tutoriel vous permet de delimiter un bassin versant à partir d’un modèle d’élévation numérique et de coordonnées GPS d’un point d’écoulement.</p>
+<p>Ce tutoriel vous permet de délimiter un bassin versant à partir d’un modèle numérique d’élévation et des coordonnées GPS d’un exutoire.</p>
 </div>
 <table class="card-other-values"><tbody><tr>
 <td>
@@ -275,7 +304,7 @@ Joël Gaxotte &amp; Audrey Campeau
 </section><section id="visualisation-de-données" class="level1"><h1>Visualisation de données</h1>
 <div id="listing-dataviz" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UiUyQ0VkdWNhdGlvbiUyQ0xpbW5vbG9neQ==" data-listing-date-sort="1723262400000">
+<div class="g-col-1" data-index="0" data-categories="UiUyQyVDMyU4OWR1Y2F0aW9uJTJDTGltbm9sb2dpZQ==" data-listing-date-sort="1723262400000">
 <a href="https://audreycampeau.github.io/GEO1315_2024_Dataviz/" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -288,13 +317,13 @@ Visualisation des données physiques (GEO1315, édition 2024)
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('RWR1Y2F0aW9u'); return false;">Education</div>
+<div class="listing-category" onclick="window.quartoListingCategory('JUMzJTg5ZHVjYXRpb24='); return false;">Éducation</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TGltbm9sb2d5'); return false;">Limnology</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TGltbm9sb2dpZQ=='); return false;">Limnologie</div>
 
 </div>
 <div class="card-text listing-description delink">
-<p>Ce document comporte une courte analyse de données sur les données physiques récoltées par vous 🫵, futures géographes, durant le cours terrain 1 en géographie</p>
+<p>Ce document présente une courte analyse des données physiques récoltées par vous 🫵, futures et futurs géographes, durant le cours Terrain 1 en géographie.</p>
 </div>
 <table class="card-other-values"><tbody><tr>
 <td>
@@ -307,7 +336,7 @@ Sara-Ève Dionne &amp; Audrey Campeau
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="UiUyQ0VkdWNhdGlvbiUyQ0xpbW5vbG9neQ==" data-listing-date-sort="1757476800000">
+<div class="g-col-1" data-index="1" data-categories="UiUyQyVDMyU4OWR1Y2F0aW9uJTJDTGltbm9sb2dpZQ==" data-listing-date-sort="1757476800000">
 <a href="https://audreycampeau.github.io/GEO1315_2025_DataViz/" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -320,13 +349,13 @@ Visualisation des données physiques (GEO1315, édition 2025)
 
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('RWR1Y2F0aW9u'); return false;">Education</div>
+<div class="listing-category" onclick="window.quartoListingCategory('JUMzJTg5ZHVjYXRpb24='); return false;">Éducation</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TGltbm9sb2d5'); return false;">Limnology</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TGltbm9sb2dpZQ=='); return false;">Limnologie</div>
 
 </div>
 <div class="card-text listing-description delink">
-<p>Ce document comporte une courte analyse de données sur les données physiques récoltées par vous 🫵, futures géographes, durant le cours terrain 1 en géographie</p>
+<p>Ce document présente une courte analyse des données physiques récoltées par vous 🫵, futures et futurs géographes, durant le cours Terrain 1 en géographie.</p>
 </div>
 <table class="card-other-values"><tbody><tr>
 <td>
@@ -334,6 +363,40 @@ authors
 </td>
 <td class="authors">
 François Kabambi &amp; Audrey Campeau
+</td>
+</tr></tbody></table>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
+</div>
+</section><section id="tableaux-blancs" class="level1"><h1>Tableaux blancs</h1>
+<div id="listing-whiteboards" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="JUMzJTg5ZHVjYXRpb24=" data-listing-date-sort="1796792400000">
+<a href="../ressources/Whiteboards/GEO6100_2026/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/Teaching/Logo_GEO6100_2026.gif" class="thumbnail-image card-img" style="height: 150px;"></p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title" data-anchor-id="tableaux-blancs">
+Meilleurs tableaux blancs (GEO6100, édition 2026)
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('JUMzJTg5ZHVjYXRpb24='); return false;">Éducation</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Voici les trois meilleurs tableaux blancs produits par les personnes étudiantes du cours Dynamiques des écosystèmes (GEO6100), cohorte 2026, à l’Université de Montréal.</p>
+</div>
+<table class="card-other-values"><tbody><tr>
+<td>
+authors
+</td>
+<td class="authors">
+Olivier Grégoire, Maxime Auger, Lily Therrien
 </td>
 </tr></tbody></table>
 </div>

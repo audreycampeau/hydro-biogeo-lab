@@ -1,0 +1,59 @@
+---
+title: "Lauréats du meilleur tableau blanc"
+editor: visual
+affiliation: "Département de géographie, Université de Montréal"
+lang: fr
+
+format:
+  html:
+    theme: lumo
+    toc-title: "Table des matières"
+    number-sections: false
+    embed-resources: true
+
+fig-cap-location: bottom
+date: today
+description: "Voici les trois meilleurs tableaux blancs produits par les personnes étudiantes du cours Dynamiques des écosystèmes (GEO6100), cohorte 2026, à l'Université de Montréal."
+title-block-banner: "#468faf"
+title-block-banner-color: "#f5f5f0"
+categories: [Éducation]
+image: Logo_GEO6100_2026.gif
+---
+
+![](Logo_GEO6100_2026.gif){style="border-radius: 50%; object-fit: cover;" fig-align="center" width="300"}
+
+# Première place 🥇
+
+## Olivier Grégoire
+
+**Candidat à la maîtrise en géographie à l'Université McGill**
+
+**Ma question :** Comment les conditions hydroclimatiques et pédologiques affectent-elles le mouvement du phosphore dans le bassin versant agricole de la rivière des Hurons?
+
+Pour en savoir plus, cliquez sur l'image ↓
+
+[![Tableau blanc d'Olivier Grégoire](Gregoire_2026.png)](https://www.canva.com/design/DAHVYkSb_v8/PUxaokmPrwfHsoQStgO69g/edit)
+
+# Deuxième place 🥈
+
+## Maxime Auger
+
+**Étudiant au baccalauréat spécialisé en géographie environnementale à l'Université de Montréal**
+
+**Ma question :** Quelle est l'influence du drainage et du pompage agricoles sur la croissance des arbres et le régime hydrique de la tourbière de Lanoraie?
+
+Pour en savoir plus, cliquez sur l'image ↓
+
+[![Tableau blanc de Maxime Auger](Auger_2026.png)](https://www.canva.com/design/DAHV4EePHw8/NnHvsXjDIT2OWIyEJ9-nvw/edit)
+
+# Troisième place 🥉
+
+## Lily Therrien
+
+**Étudiante à la maîtrise en environnement et développement durable à l'Université de Montréal**
+
+**Ma question :** Comment les variations climatiques et les conditions du sol peuvent-elles influencer la dynamique du méthane dans la toundra?
+
+Pour en savoir plus, cliquez sur l'image ↓
+
+[![Tableau blanc de Lily Therrien](Therrien_2026.png)](https://www.canva.com/design/DAHVxYumivg/WXMm_xRLg9ULMtoj-mN8WA/edit)

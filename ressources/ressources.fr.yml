@@ -1,0 +1,8 @@
+- title: Comment délimiter un bassin versant dans R?
+  path: https://audreycampeau.github.io/tutoriel-delim-BV/
+  image: ../images/tutorials/watershed_delin_preview.png
+  authors: "Joël Gaxotte & Audrey Campeau"
+  description: >
+    Ce tutoriel vous permet de délimiter un bassin versant à partir d'un modèle numérique
+    d'élévation et des coordonnées GPS d'un exutoire.
+  categories: [R, SIG, Hydrologie]

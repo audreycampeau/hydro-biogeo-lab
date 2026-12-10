@@ -13,7 +13,7 @@ listing:
     categories: true
     sort: "date"
     fields: [image, title, authors, description, categories]
-  - id: Whiteboards
+  - id: whiteboards
     contents: whiteboards.yml   # source file
     type: grid
     categories: true
@@ -33,5 +33,5 @@ listing:
 
 # Whiteboards
 
-::: {}
+::: {#whiteboards}
 :::

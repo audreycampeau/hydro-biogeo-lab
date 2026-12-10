@@ -1,8 +1,8 @@
-- title: Comment delimiter un bassin versant dans R?
+- title: How to delineate a watershed in R?
   path: https://audreycampeau.github.io/tutoriel-delim-BV/
   image: ../images/tutorials/watershed_delin_preview.png
   authors: "Joël Gaxotte & Audrey Campeau"
   description: >
-    Ce tutoriel vous permet de delimiter un bassin versant à partir d'un modèle d'élévation
-    numérique et de coordonnées GPS d'un point d'écoulement.
+    This tutorial shows you how to delineate a watershed from a digital elevation
+    model and the GPS coordinates of an outlet point.
   categories: [R, GIS, Hydrology]

@@ -46,7 +46,7 @@ I am a member of the [Groupe de recherche interuniversitaire en limnologie (GRIL
 
 - *King Carl XVI Gustaf’s 50^th^ anniversary fund* for science, technology and the environment (2020)
 
-- *Alfort Prize- Best PhD in Natural Geography* from the Swedish Society for Anthropology and Geography (SSAG) (2020)
+- *Alfort Prize – Best PhD in Natural Geography* from the Swedish Society for Anthropology and Geography (SSAG) (2020)
 
 ## Teaching
 
@@ -54,9 +54,9 @@ I teach several courses at the department including:
 
 - Field course in physical and human geography (Terrain 1 \| [GEO1315](https://admission.umontreal.ca/cours-et-horaires/cours/geo-1315/))
 
-- Watershed (Bassins Versants \| [GEO3162](https://admission.umontreal.ca/cours-et-horaires/cours/geo-3162/)),
+- Watersheds (Bassins versants \| [GEO3162](https://admission.umontreal.ca/cours-et-horaires/cours/geo-3162/))
 
-- Ecosystem dynamics (Dynamiques des Écosystèmes \| [GEO6100](https://admission.umontreal.ca/cours-et-horaires/cours/geo-6100/))
+- Ecosystem dynamics (Dynamiques des écosystèmes \| [GEO6100](https://admission.umontreal.ca/cours-et-horaires/cours/geo-6100/))
 
 - Data visualization (coming up in 2027)
 
@@ -65,7 +65,7 @@ I teach several courses at the department including:
 :::
 ::::
 
-You can visualise the data collected for the physical geography portion of the field courses 👇 across different editions. Those reports were produced in collaboration with students and grad-students as part of individual projects using R programming and Quarto.
+You can visualise the data collected for the physical geography portion of the field courses 👇 across different editions. Those reports were produced in collaboration with undergraduate and graduate students as part of individual projects using R programming and Quarto.
 
 :::::: grid
 ::: g-col-4

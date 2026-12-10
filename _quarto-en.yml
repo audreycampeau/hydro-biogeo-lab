@@ -17,5 +17,5 @@ website:
             href: team/members/members.qmd
       - text: "Publications"
         href: publications/publications.qmd
-      - text: "Educational Resources"
+      - text: "Resources"
         href: ressources/ressources.qmd

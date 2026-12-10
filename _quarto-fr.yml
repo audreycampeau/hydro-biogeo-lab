@@ -23,7 +23,7 @@ website:
             href: team/members/members.qmd
       - text: "Publications"
         href: publications/publications.qmd
-      - text: "Ressources éducatives"
+      - text: "Ressources"
         href: ressources/ressources.qmd
 
   page-footer:

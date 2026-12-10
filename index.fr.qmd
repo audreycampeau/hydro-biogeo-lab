@@ -26,7 +26,7 @@ Ce site sert de **plateforme de diffusion** pour la recherche que nous menons co
 
 Vous y trouverez :
 
-- Des tutoriels et du matériel de visualisation de données dans la page des ressources éducatives.
+- Des tutoriels, du matériel de visualisation de données et des tableaux blancs étudiants dans la page des ressources.
 
 - Les portfolios individuels des membres de l'équipe, avec plus d'information sur leurs projets de recherche.
 

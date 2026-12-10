@@ -1,62 +1,57 @@
 ---
-title: "Vainqueurs du meilleur tableau blanc "
-#author: "Olivier Grégoir, Maxime Auger, Lily Therien"
+title: "Best whiteboard winners"
 editor: visual
-affiliation: "Département de géographie, Université de Montréal"
-lang: fr
+affiliation: "Department of Geography, Université de Montréal"
 
 format:
   html:
     theme: lumo
-    toc-title: "Table des matières"
     number-sections: false
     embed-resources: true
 
 fig-cap-location: bottom
 date: today
-description: "Voici les trois meilleurs tableaux blancs produits par les étudiants du cours dynamiques des écosystèmes (GEO6100) de la cohorte 2026 à l'Université de Montréal"
+description: "The three best whiteboards produced by students in the Ecosystem Dynamics course (GEO6100), 2026 cohort, at the Université de Montréal."
 title-block-banner: "#468faf"
-title-block-banner-color: "#eef6f"
+title-block-banner-color: "#f5f5f0"
 categories: [Education]
-image: .../images/Teaching/Logo_GEO6100_2026.gif 
+image: Logo_GEO6100_2026.gif
 ---
 
 ![](Logo_GEO6100_2026.gif){style="border-radius: 50%; object-fit: cover;" fig-align="center" width="300"}
 
-# Première Place 🥇
+# First place 🥇
 
-### Olivier Grégoire
+## Olivier Grégoire
 
-**Candidat à la maitrise en géographie à McGill**
+**Master's student in geography at McGill University**
 
-**Ma question:** Comment les conditions hydro-climatiques et pédologiques affectent le mouvement du phoshpore dans le bassin versant agricole de la\
-rivière des Hurons?
+**My question:** How do hydroclimatic and soil conditions affect phosphorus movement in the agricultural watershed of the rivière des Hurons?
 
-Pour en savoir plus, cliquez sur l'image ↓
+To learn more, click on the image ↓
 
-[![Tableau blanc d'Olivier Grégoire](Gregoire_2026.png)](https://www.canva.com/design/DAHVYkSb_v8/PUxaokmPrwfHsoQStgO69g/edit)
+[![Olivier Grégoire's whiteboard](Gregoire_2026.png)](https://www.canva.com/design/DAHVYkSb_v8/PUxaokmPrwfHsoQStgO69g/edit)
 
-# Deuxième place 🥈
+# Second place 🥈
 
 ## Maxime Auger
 
-**Étudiant au baccalauréat honour en géographie environmentale à l'Université de Montréal**
+**Honours bachelor's student in environmental geography at the Université de Montréal**
 
-**Ma question:** Quelles est l'influence du drainage et du pompage agricole sur la\
-croissance des arbres et le régime hydrique de la tourbière Lanoraie?
+**My question:** What is the influence of agricultural drainage and pumping on tree growth and the hydrological regime of the Lanoraie peatland?
 
-pour en savoir plus cliquez sur l'image ↓
+To learn more, click on the image ↓
 
-[![Tableau blanc de Maxime Auger](Auger_2026.png)](https://www.canva.com/design/DAHV4EePHw8/NnHvsXjDIT2OWIyEJ9-nvw/edit)
+[![Maxime Auger's whiteboard](Auger_2026.png)](https://www.canva.com/design/DAHV4EePHw8/NnHvsXjDIT2OWIyEJ9-nvw/edit)
 
-# Troisième place 🥉
+# Third place 🥉
 
 ## Lily Therrien
 
-**Étudiante à la maitrise en environnement et développement durable à l'Université de Montréal**
+**Master's student in environment and sustainable development at the Université de Montréal**
 
-**Ma question:** Comment les variations climatique et conditions du sol peuvent influencer la dynamique du méthane dans la toundra?
+**My question:** How can climate variations and soil conditions influence methane dynamics in the tundra?
 
-pour en savoir plus cliquez sur l'image ↓
+To learn more, click on the image ↓
 
-[![Tableau blanc de Lily Therrien](Therrien_2026.png)](https://www.canva.com/design/DAHVxYumivg/WXMm_xRLg9ULMtoj-mN8WA/edit)
+[![Lily Therrien's whiteboard](Therrien_2026.png)](https://www.canva.com/design/DAHVxYumivg/WXMm_xRLg9ULMtoj-mN8WA/edit)

@@ -14,21 +14,21 @@ The Hydro Biogeo Lab is an interdisciplinary research group studying the hydrolo
 
 Our research is based mostly on field observations and carried across multiple scales. We combine multiple tools including automated and continuous *in-situ* sensor measurements, isotopic tracers and geospatial data analysis.
 
-We are based at the [departement of geography of University of Montréal](https://geographie.umontreal.ca/accueil/), located at Campus-MIL
+We are based at the [Department of Geography at the Université de Montréal](https://geographie.umontreal.ca/accueil/), located at Campus MIL.
 
 ![](images/Home_header.png){fig-align="center"}
 
 ## How to use this website
 
-This websites serves as a **diffusion platform** for the research we do collectively in the lab.
+This website serves as a **diffusion platform** for the research we do collectively in the lab.
 
 Here, you will find:
 
-- Tutorials and data viz material in the educational resources page.
+- Tutorials, data viz material and student whiteboards on the resources page.
 
 - Individual portfolios from team members with more information on their research projects.
 
-- A list of publications, field sites, tools and equipement that form the core basis of our work.
+- A list of publications, field sites, tools and equipment that form the core basis of our work.
 
 We hold strong beliefs in the importance of making our science and knowledge accessible.
 

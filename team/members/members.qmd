@@ -21,7 +21,7 @@ My field site within the Hydro Biogeo Lab is located in the north of Saguenay. T
 :::
 
 ::: g-col-4
-![](/images/members/Mathilde.png){fig-align="right" width="200"}
+![](/images/members/Mathilde.png){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -29,19 +29,19 @@ My field site within the Hydro Biogeo Lab is located in the north of Saguenay. T
 
 Co-supervised with [Sylvain Jutras](https://www.ffgg.ulaval.ca/faculte/departement-des-sciences-du-bois-et-de-la-foret/personnel-enseignant/sylvain-jutras)
 
-How headwater stream CO₂ CH₄ emissions respond to hydro-climatic dynamics?
+How do headwater stream CO₂ and CH₄ emissions respond to hydroclimatic dynamics?
 
-My field site are distributed across a climate gradient including three monitored forested headwater catchments in Québec. I combine multiple sensors to continuously trace dissolved gas concentrations, stream network expansion and contraction, and turbulent gas exchange dynamics.
+My field sites are distributed across a climate gradient including three monitored forested headwater catchments in Québec. I combine multiple sensors to continuously trace dissolved gas concentrations, stream network expansion and contraction, and turbulent gas exchange dynamics.
 
-\[Find out more → <a href="https://github.com/USERNAME" aria-label="GitHub"><i class="bi bi-github"></i></a>
+\[Find out more → <a href="https://github.com/USERNAME" aria-label="GitHub"><i class="bi bi-github"></i></a> \]
 :::
 
 ::: g-col-4
-![](/images/members/William.png){fig-align="right" width="200"}
+![](/images/members/WilliamTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 :::::::
 
-## Master researchers
+## Master's researchers
 
 ::::::::::: grid
 ::: g-col-8
@@ -49,7 +49,7 @@ My field site are distributed across a climate gradient including three monitore
 
 How do storm events shape lateral carbon export in forested headwater streams?
 
-I lead the [SBL headwater catchment](https://www.google.ca/maps/d/edit?mid=1CkgXsz_RnwBhu3fuFGAUrb8hB-nOmpE&ll=45.98854440917971%2C-74.01099000000002&z=17) where I have instrumented a headwater stream and a preferential groundwater flow slope with sensors. I measure continuously CO₂, CH₄ and O₂ gas concentration, along side C-DOM, conductivity, water table height and temperature.
+I lead the [SBL headwater catchment](https://www.google.ca/maps/d/edit?mid=1CkgXsz_RnwBhu3fuFGAUrb8hB-nOmpE&ll=45.98854440917971%2C-74.01099000000002&z=17) where I have instrumented a headwater stream and a preferential groundwater flow slope with sensors. I continuously measure CO₂, CH₄ and O₂ gas concentrations, alongside C-DOM, conductivity, water table height and temperature.
 
 \[Find out more →\]
 :::
@@ -57,7 +57,7 @@ I lead the [SBL headwater catchment](https://www.google.ca/maps/d/edit?mid=1CkgX
 ::: g-col-4
 ### 
 
-![](/images/members/Leonie.png){fig-align="right" width="200"}
+![](/images/members/LeonieTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -67,15 +67,15 @@ Co-supervised with [Alexis Berg](https://sites.google.com/site/alexisbergspage/)
 
 What can Earth System Models tell us about the future of land carbon export to oceans globally?
 
-I use the [CNRM-ESM2-1](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019MS001791) model to test the effect of different climate change scenarios on organic carbon export from rivers to oceans worldwide
+I use the [CNRM-ESM2-1](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019MS001791) model to test the effect of different climate change scenarios on organic carbon export from rivers to oceans worldwide.
 
-I produced the tutorial "[How to delineate a watershed on R](https://joelgaxotte.github.io/Delineation_R/Delineation_false.html)", which you can find in the resources page.
+I produced the tutorial "[How to delineate a watershed in R](https://joelgaxotte.github.io/Delineation_R/Delineation_false.html)", which you can find in the resources page.
 :::
 
 ::: g-col-4
 ### 
 
-![](/images/members/Joel.png){fig-align="right" width="200"}
+![](/images/members/JoelTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -83,7 +83,7 @@ I produced the tutorial "[How to delineate a watershed on R](https://joelgaxotte
 
 Co-supervised with [Jean-François Lapierre](https://www.lapierrelab.com)
 
-What is the greenhouse gases footprint of agriculture drainage ditches in southern Québec and how can we better inform regional budgets?
+What is the greenhouse gas footprint of agricultural drainage ditches in southern Québec and how can we better inform regional budgets?
 
 \[Find out more →\]
 :::
@@ -91,7 +91,7 @@ What is the greenhouse gases footprint of agriculture drainage ditches in southe
 ::: g-col-4
 ### 
 
-![](/images/members/Leon.png){fig-align="right" width="200"}
+![](/images/members/Leon.JPG){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 
 ::: g-col-8
@@ -107,11 +107,11 @@ We are examining the populations of two rare dragonfly species, the Rapids Clubt
 ::: g-col-4
 ### 
 
-![](/images/members/Nina.png){fig-align="right" width="200"}
+![](/images/members/Nina.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
 :::
 :::::::::::
 
-## Bachelor researchers
+## Undergraduate researchers
 
 ::::: grid
 ::: g-col-4
