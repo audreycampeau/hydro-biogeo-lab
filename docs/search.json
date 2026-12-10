@@ -179,7 +179,7 @@
     "href": "team/PI/PI.html#teaching",
     "title": "Audrey Campeau",
     "section": "Teaching",
-    "text": "Teaching\nI teach several courses at the department including:\n\nField course in physical and human geography (Terrain 1 | GEO1315)\nWatersheds (Bassins versants | GEO3162)\nEcosystem dynamics (Dynamiques des écosystèmes | GEO6100)\nData visualization (coming up in 2027)\n\n\n\n\n\n\nYou can visualise the data collected for the physical geography portion of the field courses 👇 across different editions. Those reports were produced in collaboration with undergraduate and graduate students as part of individual projects using R programming and Quarto.\n\n\n2026 Data Viz report\n\n[Coming up soon]\n\n\n2025 Data Viz report\n\n[Check it out here →]\n\n\n2024 Data Viz report\n\n[Check it out here →]"
+    "text": "Teaching\nI teach several courses at the department including:\n\nField course in physical and human geography (Terrain 1 | GEO1315)\nWatersheds (Bassins versants | GEO3162)\nEcosystem dynamics (Dynamiques des écosystèmes | GEO6100)\nData visualization (coming up in 2027)\n\nYou will find several projects produced by students in these courses in the Ressources tabs"
   },
   {
     "objectID": "ressources/Whiteboards/GEO6100_2026/index.html#olivier-grégoire",
@@ -201,54 +201,5 @@
     "title": "Best whiteboard winners",
     "section": "Lily Therrien",
     "text": "Lily Therrien\nMaster’s student in environment and sustainable development at the Université de Montréal\nMy question: How can climate variations and soil conditions influence methane dynamics in the tundra?\nTo learn more, click on the image ↓\n\n\n\nLily Therrien’s whiteboard"
-  },
-  {
-    "objectID": "team/members/members.fr.html",
-    "href": "team/members/members.fr.html",
-    "title": "Membres actuels",
-    "section": "",
-    "text": "En codirection avec Jean-François Lapierre\nQuel est l’impact des feux de forêt sur le cycle du carbone aquatique? Dans ma thèse, j’utilise une combinaison d’approches pour répondre à cette vaste question à différentes échelles spatiales et temporelles.\nMon site d’étude au sein du laboratoire se trouve au nord du Saguenay. J’y effectue un suivi du niveau d’eau le long de deux gradients hydrologiques, du ruisseau d’amont au lac d’amont, jusqu’aux lacs qui confluent en aval, dans des bassins versants touchés ou non par des feux de forêt. Dans les bassins brûlés, je suis aussi les concentrations de gaz dissous (CO₂, CH₄ et O₂) et j’applique des traceurs isotopiques du carbone et de l’eau le long de ces deux transects.\n[Pour en savoir plus →   ]\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Sylvain Jutras\nComment les émissions de CO₂ et de CH₄ des ruisseaux de tête réagissent-elles à la dynamique hydroclimatique?\nMes sites d’étude sont répartis le long d’un gradient climatique et comprennent trois bassins versants forestiers d’amont instrumentés au Québec. Je combine plusieurs capteurs pour suivre en continu les concentrations de gaz dissous, l’expansion et la contraction du réseau hydrographique, ainsi que la dynamique des échanges gazeux issue de la turbulence de l’écoulement.\n[Pour en savoir plus →  ]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComment les épisodes de crue façonnent-ils l’exportation latérale du carbone dans les ruisseaux forestiers d’amont?\nJe suis responsable du bassin versant d’amont de la SBL, où j’ai instrumenté un ruisseau de tête et un versant à écoulement préférentiel d’eau souterraine. J’y mesure en continu les concentrations de CO₂, de CH₄ et d’O₂, ainsi que la MODC (C-DOM), la conductivité, la hauteur de la nappe phréatique et la température.\n[Pour en savoir plus →]\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Alexis Berg\nQue peuvent nous apprendre les modèles du système terrestre sur l’avenir de l’exportation du carbone terrestre vers les océans à l’échelle mondiale?\nJ’utilise le modèle CNRM-ESM2-1 pour tester l’effet de différents scénarios de changements climatiques sur l’exportation de carbone organique des rivières vers les océans à travers le monde.\nJ’ai produit le tutoriel « Comment délimiter un bassin versant dans R », que vous trouverez dans la page des ressources.\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Jean-François Lapierre\nQuelle est l’empreinte en gaz à effet de serre des fossés de drainage agricole dans le sud du Québec, et comment pouvons-nous mieux éclairer les bilans régionaux?\n[Pour en savoir plus →]\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Julia Mlynarek\nNous étudions les populations de deux espèces rares de libellules, le Phanogomphus quadricolor et le Gomphurus ventricosus, récemment identifiées le long d’un tronçon de la rivière Nicolet, au Québec. Mon projet vise à mieux comprendre les caractéristiques de l’habitat (à l’échelle locale et du paysage) de ces deux espèces afin d’orienter plus efficacement les stratégies de conservation.\n[Pour en savoir plus →]"
-  },
-  {
-    "objectID": "team/members/members.fr.html#doctorat",
-    "href": "team/members/members.fr.html#doctorat",
-    "title": "Membres actuels",
-    "section": "",
-    "text": "En codirection avec Jean-François Lapierre\nQuel est l’impact des feux de forêt sur le cycle du carbone aquatique? Dans ma thèse, j’utilise une combinaison d’approches pour répondre à cette vaste question à différentes échelles spatiales et temporelles.\nMon site d’étude au sein du laboratoire se trouve au nord du Saguenay. J’y effectue un suivi du niveau d’eau le long de deux gradients hydrologiques, du ruisseau d’amont au lac d’amont, jusqu’aux lacs qui confluent en aval, dans des bassins versants touchés ou non par des feux de forêt. Dans les bassins brûlés, je suis aussi les concentrations de gaz dissous (CO₂, CH₄ et O₂) et j’applique des traceurs isotopiques du carbone et de l’eau le long de ces deux transects.\n[Pour en savoir plus →   ]\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Sylvain Jutras\nComment les émissions de CO₂ et de CH₄ des ruisseaux de tête réagissent-elles à la dynamique hydroclimatique?\nMes sites d’étude sont répartis le long d’un gradient climatique et comprennent trois bassins versants forestiers d’amont instrumentés au Québec. Je combine plusieurs capteurs pour suivre en continu les concentrations de gaz dissous, l’expansion et la contraction du réseau hydrographique, ainsi que la dynamique des échanges gazeux issue de la turbulence de l’écoulement.\n[Pour en savoir plus →  ]"
-  },
-  {
-    "objectID": "team/members/members.fr.html#maîtrise",
-    "href": "team/members/members.fr.html#maîtrise",
-    "title": "Membres actuels",
-    "section": "",
-    "text": "Comment les épisodes de crue façonnent-ils l’exportation latérale du carbone dans les ruisseaux forestiers d’amont?\nJe suis responsable du bassin versant d’amont de la SBL, où j’ai instrumenté un ruisseau de tête et un versant à écoulement préférentiel d’eau souterraine. J’y mesure en continu les concentrations de CO₂, de CH₄ et d’O₂, ainsi que la MODC (C-DOM), la conductivité, la hauteur de la nappe phréatique et la température.\n[Pour en savoir plus →]\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Alexis Berg\nQue peuvent nous apprendre les modèles du système terrestre sur l’avenir de l’exportation du carbone terrestre vers les océans à l’échelle mondiale?\nJ’utilise le modèle CNRM-ESM2-1 pour tester l’effet de différents scénarios de changements climatiques sur l’exportation de carbone organique des rivières vers les océans à travers le monde.\nJ’ai produit le tutoriel « Comment délimiter un bassin versant dans R », que vous trouverez dans la page des ressources.\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Jean-François Lapierre\nQuelle est l’empreinte en gaz à effet de serre des fossés de drainage agricole dans le sud du Québec, et comment pouvons-nous mieux éclairer les bilans régionaux?\n[Pour en savoir plus →]\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Julia Mlynarek\nNous étudions les populations de deux espèces rares de libellules, le Phanogomphus quadricolor et le Gomphurus ventricosus, récemment identifiées le long d’un tronçon de la rivière Nicolet, au Québec. Mon projet vise à mieux comprendre les caractéristiques de l’habitat (à l’échelle locale et du paysage) de ces deux espèces afin d’orienter plus efficacement les stratégies de conservation.\n[Pour en savoir plus →]"
-  },
-  {
-    "objectID": "team/PI/PI.fr.html#biographie",
-    "href": "team/PI/PI.fr.html#biographie",
-    "title": "Audrey Campeau",
-    "section": "Biographie",
-    "text": "Biographie\n\n\nJe suis biogéochimiste des bassins versants au Département de géographie de l’Université de Montréal. Mes recherches portent sur la façon dont le carbone et d’autres éléments sont transportés et transformés entre la terre et l’eau, d’un simple ruisseau jusqu’à l’échelle planétaire. Mon désir de faire de la recherche découle d’une profonde curiosité envers le monde naturel et la manière dont il évoluera sous les pressions environnementales.\nMes recherches sont aussi influencées par un amour de longue date pour les arts visuels. Au fil de ma carrière universitaire, j’ai développé une expertise en visualisation de données et en programmation, que j’utilise autant pour analyser des données que pour communiquer la science. Pour moi, la science est une démarche fondamentalement créative, et chaque projet de recherche porte l’empreinte de la personne qui le mène. Comme directrice de recherche, j’adore voir ces trajectoires uniques se déployer et accompagner les personnes étudiantes tout au long du chemin.\nEn dehors du travail, je passe la majeure partie de mon temps avec mes trois (et très actifs!) jeunes enfants. J’aime aussi tous les arts textiles, surtout le tricot. Si vous me voyez porter quelque chose en laine, je l’ai probablement fait moi-même!\n\n\n\n\n\n\n\n\n\n\n\nParcours universitaire"
-  },
-  {
-    "objectID": "team/PI/PI.fr.html#affiliation",
-    "href": "team/PI/PI.fr.html#affiliation",
-    "title": "Audrey Campeau",
-    "section": "Affiliation",
-    "text": "Affiliation\n\n\nJe suis membre du Groupe de recherche interuniversitaire en limnologie (GRIL)."
-  },
-  {
-    "objectID": "team/PI/PI.fr.html#distinctions",
-    "href": "team/PI/PI.fr.html#distinctions",
-    "title": "Audrey Campeau",
-    "section": "Distinctions",
-    "text": "Distinctions\n\nPrix L’Oréal-UNESCO Pour les femmes et la science, Suède (2023)\nFonds du 50e anniversaire du roi Carl XVI Gustaf pour la science, la technologie et l’environnement (2020)\nPrix Alfort – Meilleure thèse de doctorat en géographie physique, décerné par la Société suédoise d’anthropologie et de géographie (SSAG) (2020)"
-  },
-  {
-    "objectID": "team/PI/PI.fr.html#enseignement",
-    "href": "team/PI/PI.fr.html#enseignement",
-    "title": "Audrey Campeau",
-    "section": "Enseignement",
-    "text": "Enseignement\nJ’enseigne plusieurs cours au département, notamment :\n\nTerrain en géographie physique et humaine (Terrain 1 | GEO1315)\nBassins versants (GEO3162)\nDynamiques des écosystèmes (GEO6100)\nVisualisation de données (à venir en 2027)\n\n\n\n\n\n\nVous pouvez visualiser les données récoltées pour le volet géographie physique des cours de terrain 👇 au fil des différentes éditions. Ces rapports ont été réalisés en collaboration avec des personnes étudiantes de premier cycle et des cycles supérieurs dans le cadre de projets individuels, à l’aide de la programmation R et de Quarto.\n\n\nRapport de visualisation 2025\n\n[Consultez-le ici →]\n\n\nRapport de visualisation 2024\n\n[Consultez-le ici →]"
   }
 ]
