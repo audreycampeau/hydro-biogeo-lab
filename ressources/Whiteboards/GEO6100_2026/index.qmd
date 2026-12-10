@@ -1,0 +1,62 @@
+---
+title: "Vainqueurs du meilleur tableau blanc "
+#author: "Olivier Grégoir, Maxime Auger, Lily Therien"
+editor: visual
+affiliation: "Département de géographie, Université de Montréal"
+lang: fr
+
+format:
+  html:
+    theme: lumo
+    toc-title: "Table des matières"
+    number-sections: false
+    embed-resources: true
+
+fig-cap-location: bottom
+date: today
+description: "Voici les trois meilleurs tableaux blancs produits par les étudiants du cours dynamiques des écosystèmes (GEO6100) de la cohorte 2026 à l'Université de Montréal"
+title-block-banner: "#468faf"
+title-block-banner-color: "#eef6f"
+categories: [Education]
+image: .../images/Teaching/Logo_GEO6100_2026.gif 
+---
+
+![](Logo_GEO6100_2026.gif){style="border-radius: 50%; object-fit: cover;" fig-align="center" width="300"}
+
+# Première Place 🥇
+
+### Olivier Grégoire
+
+**Candidat à la maitrise en géographie à McGill**
+
+**Ma question:** Comment les conditions hydro-climatiques et pédologiques affectent le mouvement du phoshpore dans le bassin versant agricole de la\
+rivière des Hurons?
+
+Pour en savoir plus, cliquez sur l'image ↓
+
+[![Tableau blanc d'Olivier Grégoire](Gregoire_2026.png)](https://www.canva.com/design/DAHVYkSb_v8/PUxaokmPrwfHsoQStgO69g/edit)
+
+# Deuxième place 🥈
+
+## Maxime Auger
+
+**Étudiant au baccalauréat honour en géographie environmentale à l'Université de Montréal**
+
+**Ma question:** Quelles est l'influence du drainage et du pompage agricole sur la\
+croissance des arbres et le régime hydrique de la tourbière Lanoraie?
+
+pour en savoir plus cliquez sur l'image ↓
+
+[![Tableau blanc de Maxime Auger](Auger_2026.png)](https://www.canva.com/design/DAHV4EePHw8/NnHvsXjDIT2OWIyEJ9-nvw/edit)
+
+# Troisième place 🥉
+
+## Lily Therrien
+
+**Étudiante à la maitrise en environnement et développement durable à l'Université de Montréal**
+
+**Ma question:** Comment les variations climatique et conditions du sol peuvent influencer la dynamique du méthane dans la toundra?
+
+pour en savoir plus cliquez sur l'image ↓
+
+[![Tableau blanc de Lily Therrien](Therrien_2026.png)](https://www.canva.com/design/DAHVxYumivg/WXMm_xRLg9ULMtoj-mN8WA/edit)

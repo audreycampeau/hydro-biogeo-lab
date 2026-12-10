@@ -13,6 +13,12 @@ listing:
     categories: true
     sort: "date"
     fields: [image, title, authors, description, categories]
+  - id: Whiteboards
+    contents: whiteboards.yml   # source file
+    type: grid
+    categories: true
+    sort: "date"
+    fields: [image, title, authors, description, categories]
 ---
 
 # Tutorials
@@ -23,4 +29,9 @@ listing:
 # Dataviz
 
 ::: {#dataviz}
+:::
+
+# Whiteboards
+
+::: {}
 :::
