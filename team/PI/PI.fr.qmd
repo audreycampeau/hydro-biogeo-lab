@@ -60,35 +60,4 @@ J'enseigne plusieurs cours au département, notamment :
 
 - Visualisation de données (à venir en 2027)
 
-:::: grid
-::: g-col-8
-:::
-::::
-
-Vous pouvez visualiser les données récoltées pour le volet géographie physique des cours de terrain 👇 au fil des différentes éditions. Ces rapports ont été réalisés en collaboration avec des personnes étudiantes de premier cycle et des cycles supérieurs dans le cadre de projets individuels, à l'aide de la programmation R et de Quarto.
-
-:::::: grid
-::: g-col-4
-#### Rapport de visualisation 2026
-
-![](/images/Teaching/Logo_2026.png){width="300"}
-
-\[Bientôt disponible\]
-:::
-
-::: g-col-4
-#### Rapport de visualisation 2025
-
-![](/images/Teaching/Logo_2025.png){width="300"}
-
-\[[Consultez-le ici →](https://audreycampeau.github.io/GEO1315_2025_DataViz/)\]
-:::
-
-::: g-col-4
-#### Rapport de visualisation 2024
-
-![](/images/Teaching/Logo_2024.png){width="300"}
-
-\[[Consultez-le ici →](https://audreycampeau.github.io/geo-terrain/)\]
-:::
-::::::
+Vous trouverez dans l'onglet Ressources, plusieurs projets réalisés par des étudiant.e.s de ces cours.

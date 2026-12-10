@@ -222,5 +222,33 @@
     "title": "Membres actuels",
     "section": "",
     "text": "Comment les épisodes de crue façonnent-ils l’exportation latérale du carbone dans les ruisseaux forestiers d’amont?\nJe suis responsable du bassin versant d’amont de la SBL, où j’ai instrumenté un ruisseau de tête et un versant à écoulement préférentiel d’eau souterraine. J’y mesure en continu les concentrations de CO₂, de CH₄ et d’O₂, ainsi que la MODC (C-DOM), la conductivité, la hauteur de la nappe phréatique et la température.\n[Pour en savoir plus →]\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Alexis Berg\nQue peuvent nous apprendre les modèles du système terrestre sur l’avenir de l’exportation du carbone terrestre vers les océans à l’échelle mondiale?\nJ’utilise le modèle CNRM-ESM2-1 pour tester l’effet de différents scénarios de changements climatiques sur l’exportation de carbone organique des rivières vers les océans à travers le monde.\nJ’ai produit le tutoriel « Comment délimiter un bassin versant dans R », que vous trouverez dans la page des ressources.\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Jean-François Lapierre\nQuelle est l’empreinte en gaz à effet de serre des fossés de drainage agricole dans le sud du Québec, et comment pouvons-nous mieux éclairer les bilans régionaux?\n[Pour en savoir plus →]\n\n\n\n\n\n\n\n\n\n\n\nEn codirection avec Julia Mlynarek\nNous étudions les populations de deux espèces rares de libellules, le Phanogomphus quadricolor et le Gomphurus ventricosus, récemment identifiées le long d’un tronçon de la rivière Nicolet, au Québec. Mon projet vise à mieux comprendre les caractéristiques de l’habitat (à l’échelle locale et du paysage) de ces deux espèces afin d’orienter plus efficacement les stratégies de conservation.\n[Pour en savoir plus →]"
+  },
+  {
+    "objectID": "team/PI/PI.fr.html#biographie",
+    "href": "team/PI/PI.fr.html#biographie",
+    "title": "Audrey Campeau",
+    "section": "Biographie",
+    "text": "Biographie\n\n\nJe suis biogéochimiste des bassins versants au Département de géographie de l’Université de Montréal. Mes recherches portent sur la façon dont le carbone et d’autres éléments sont transportés et transformés entre la terre et l’eau, d’un simple ruisseau jusqu’à l’échelle planétaire. Mon désir de faire de la recherche découle d’une profonde curiosité envers le monde naturel et la manière dont il évoluera sous les pressions environnementales.\nMes recherches sont aussi influencées par un amour de longue date pour les arts visuels. Au fil de ma carrière universitaire, j’ai développé une expertise en visualisation de données et en programmation, que j’utilise autant pour analyser des données que pour communiquer la science. Pour moi, la science est une démarche fondamentalement créative, et chaque projet de recherche porte l’empreinte de la personne qui le mène. Comme directrice de recherche, j’adore voir ces trajectoires uniques se déployer et accompagner les personnes étudiantes tout au long du chemin.\nEn dehors du travail, je passe la majeure partie de mon temps avec mes trois (et très actifs!) jeunes enfants. J’aime aussi tous les arts textiles, surtout le tricot. Si vous me voyez porter quelque chose en laine, je l’ai probablement fait moi-même!\n\n\n\n\n\n\n\n\n\n\n\nParcours universitaire"
+  },
+  {
+    "objectID": "team/PI/PI.fr.html#affiliation",
+    "href": "team/PI/PI.fr.html#affiliation",
+    "title": "Audrey Campeau",
+    "section": "Affiliation",
+    "text": "Affiliation\n\n\nJe suis membre du Groupe de recherche interuniversitaire en limnologie (GRIL)."
+  },
+  {
+    "objectID": "team/PI/PI.fr.html#distinctions",
+    "href": "team/PI/PI.fr.html#distinctions",
+    "title": "Audrey Campeau",
+    "section": "Distinctions",
+    "text": "Distinctions\n\nPrix L’Oréal-UNESCO Pour les femmes et la science, Suède (2023)\nFonds du 50e anniversaire du roi Carl XVI Gustaf pour la science, la technologie et l’environnement (2020)\nPrix Alfort – Meilleure thèse de doctorat en géographie physique, décerné par la Société suédoise d’anthropologie et de géographie (SSAG) (2020)"
+  },
+  {
+    "objectID": "team/PI/PI.fr.html#enseignement",
+    "href": "team/PI/PI.fr.html#enseignement",
+    "title": "Audrey Campeau",
+    "section": "Enseignement",
+    "text": "Enseignement\nJ’enseigne plusieurs cours au département, notamment :\n\nTerrain en géographie physique et humaine (Terrain 1 | GEO1315)\nBassins versants (GEO3162)\nDynamiques des écosystèmes (GEO6100)\nVisualisation de données (à venir en 2027)\n\n\n\n\n\n\nVous pouvez visualiser les données récoltées pour le volet géographie physique des cours de terrain 👇 au fil des différentes éditions. Ces rapports ont été réalisés en collaboration avec des personnes étudiantes de premier cycle et des cycles supérieurs dans le cadre de projets individuels, à l’aide de la programmation R et de Quarto.\n\n\nRapport de visualisation 2025\n\n[Consultez-le ici →]\n\n\nRapport de visualisation 2024\n\n[Consultez-le ici →]"
   }
 ]

@@ -60,35 +60,4 @@ I teach several courses at the department including:
 
 - Data visualization (coming up in 2027)
 
-:::: grid
-::: g-col-8
-:::
-::::
-
-You can visualise the data collected for the physical geography portion of the field courses 👇 across different editions. Those reports were produced in collaboration with undergraduate and graduate students as part of individual projects using R programming and Quarto.
-
-:::::: grid
-::: g-col-4
-#### 2026 Data Viz report
-
-![](/images/Teaching/Logo_2026.png){width="300"}
-
-\[Coming up soon\]
-:::
-
-::: g-col-4
-#### 2025 Data Viz report
-
-![](/images/Teaching/Logo_2025.png){width="300"}
-
-\[[Check it out here →](https://audreycampeau.github.io/GEO1315_2025_DataViz/)\]
-:::
-
-::: g-col-4
-#### 2024 Data Viz report
-
-![](/images/Teaching/Logo_2024.png){width="300"}
-
-\[[Check it out here →](https://audreycampeau.github.io/geo-terrain/)\]
-:::
-::::::
+You will find several projects produced by students in these courses in the Ressources tabs
