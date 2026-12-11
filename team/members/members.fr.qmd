@@ -37,7 +37,7 @@ Mes sites d'étude sont répartis le long d'un gradient climatique et comprennen
 :::
 
 ::: g-col-4
-![](/images/members/WilliamTerrain.jpeg){style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;" fig-align="right"}
+![](/images/members/WilliamTerrain.jpeg){style="border-radius: 50%; object-fit: cover;" fig-align="right" width="200" height="200"}
 :::
 :::::::
 
